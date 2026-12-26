@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Negotium — Build what matters</title>
+<style>
+:root{--ink:#171717;--muted:#737373;--line:#e9e9e9;--bg:#fff;--soft:#f7f7f7}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+nav{height:72px;display:flex;align-items:center;justify-content:space-between;padding:0 max(6vw,24px);border-bottom:1px solid #f0f0f0}
+.logo{font-size:20px;font-weight:750;letter-spacing:-.8px}.navlinks{display:flex;gap:30px;color:#555;font-size:13px}.navlinks a{color:inherit;text-decoration:none}
+.pill{border:1px solid #ddd;border-radius:99px;padding:10px 16px;color:#222;text-decoration:none;font-size:13px}
+.hero{min-height:620px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:100px 24px 90px;background:radial-gradient(ellipse at 50% 0%,#f1f4ff 0%,#fff 58%)}
+.eyebrow{font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#777;font-weight:650}
+h1{font-size:clamp(52px,8vw,94px);line-height:.98;letter-spacing:-6px;margin:25px 0 22px;font-weight:720}
+.sub{font-size:19px;line-height:1.6;color:#686868;max-width:590px;margin:0 auto 34px}
+.actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}.primary{background:#171717;color:white;text-decoration:none;border-radius:99px;padding:15px 23px;font-size:14px}.secondary{border:1px solid #ddd;color:#222;text-decoration:none;border-radius:99px;padding:15px 23px;font-size:14px}
+.section{padding:92px max(6vw,24px)}.sectionhead{text-align:center;margin-bottom:42px}.sectionhead h2{font-size:40px;letter-spacing:-2px;margin:12px 0}.sectionhead p{color:var(--muted);font-size:16px}
+.product{max-width:1050px;margin:auto;border:1px solid var(--line);border-radius:28px;overflow:hidden;display:grid;grid-template-columns:1.05fr .95fr;min-height:360px;background:#fff;box-shadow:0 20px 70px #00000008}
+.productcopy{padding:55px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center}.productcopy .tag{font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:#888}.productcopy h3{font-size:38px;letter-spacing:-1.8px;margin:14px 0}.productcopy p{color:#707070;line-height:1.7;max-width:390px;margin:0 0 26px}
+.visual{background:linear-gradient(145deg,#eef2ff,#f8f8fb 55%,#e9edf7);display:flex;align-items:center;justify-content:center;padding:35px}
+.orb{width:min(260px,70%);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 28%,#fff 0%,#dce5ff 24%,#8ba4e8 58%,#5069ae 100%);box-shadow:inset -20px -25px 50px #293f7a55,0 30px 70px #5269a444;position:relative}
+.orb:after{content:"";position:absolute;inset:17% 8%;border:1px solid #ffffff99;border-radius:50%;transform:rotate(-32deg) scaleY(.36)}
+footer{border-top:1px solid var(--line);padding:28px max(6vw,24px);display:flex;justify-content:space-between;color:#888;font-size:12px}
+@media(max-width:700px){.navlinks{display:none}h1{letter-spacing:-3px}.product{grid-template-columns:1fr}.visual{min-height:260px;grid-row:1}.productcopy{padding:34px}.section{padding-top:65px;padding-bottom:65px}footer{gap:12px;flex-direction:column}}
+
+.about-intro{max-width:790px;margin:0 auto 55px;text-align:center}
+.about-intro h2{font-size:clamp(34px,5vw,58px);letter-spacing:-2.8px;line-height:1.05;margin:15px 0 20px}
+.about-intro p{font-size:17px;line-height:1.8;color:#686868}
+.pillars{max-width:1050px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.pillar{border:1px solid var(--line);border-radius:18px;padding:25px 22px;background:#fff}
+.pillar h3{font-size:17px;margin:0 0 10px;letter-spacing:-.4px}
+.pillar p{font-size:13px;line-height:1.7;color:#737373;margin:0}
+.vision{max-width:1050px;margin:65px auto 0;padding:48px;border-radius:24px;background:linear-gradient(135deg,#f4f6fc,#fafafa);text-align:center}
+.vision h3{font-size:30px;letter-spacing:-1.2px;margin:10px 0}
+.vision p{max-width:650px;margin:0 auto;color:#6e6e6e;line-height:1.8}
+@media(max-width:700px){.pillars{grid-template-columns:repeat(2,1fr)}.vision{padding:32px 22px}}
+@media(max-width:420px){.pillars{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<nav><div class="logo">negotium<span style="color:#9aa7cc">.</span></div><div class="navlinks"><a href="#products">Products</a><a href="#about">About</a></div><a class="pill" href="https://instrumentum.pages.dev/">Explore Instrumentum ↗</a></nav>
+<main>
+<section class="hero"><div class="eyebrow">An independent digital company</div><h1>Build what<br>matters.</h1><p class="sub">Building useful digital products, exploring new possibilities, and making technology more accessible.</p><div class="actions"><a class="primary" href="#products">Explore products</a><a class="secondary" href="#about">About Negotium</a></div></section>
+
+<section class="section" id="about">
+  <div class="about-intro">
+    <div class="eyebrow">About Negotium</div>
+    <h2>Beyond products.<br>Building possibilities.</h2>
+    <p>Negotium is an independent digital company focused on building and developing products across the technology landscape.</p>
+    <p>We believe innovation should be accessible, technology should be reliable, and the future should remain open to everyone. Through a growing portfolio of digital products, we aim to simplify everyday experiences, explore new possibilities, and make useful technology available to all.</p>
+  </div>
+  <div class="sectionhead"><div class="eyebrow">What drives us</div><h2>Our philosophy.</h2></div>
+  <div class="pillars">
+    <article class="pillar"><h3>Minimal by design</h3><p>Remove unnecessary complexity. Make every interaction clear and purposeful.</p></article>
+    <article class="pillar"><h3>Reliable by nature</h3><p>Build products people can trust, use, and return to.</p></article>
+    <article class="pillar"><h3>Open to everyone</h3><p>Make useful technology more accessible and support open innovation.</p></article>
+    <article class="pillar"><h3>Ambitious by vision</h3><p>Keep exploring, improving, and building for the long term.</p></article>
+  </div>
+  <div class="vision">
+    <div class="eyebrow">Our vision</div>
+    <h3>A growing ecosystem of useful technology.</h3>
+    <p>To build an ecosystem of independent digital products that make a meaningful difference in how people interact with technology.</p>
+  </div>
+</section>
+\n<section class="section" id="products"><div class="sectionhead"><div class="eyebrow">Our work</div><h2>Made to be useful.</h2><p>Explore the product currently under the Negotium roof.</p></div>
+<div class="product"><div class="productcopy"><div class="tag">Digital tools</div><h3>Instrumentum</h3><p>A growing collection of practical online tools designed to help you get things done with less friction.</p><a class="primary" href="https://instrumentum.pages.dev/">Explore Instrumentum ↗</a></div><div class="visual"><div class="orb"></div></div></div></section>
+</main>
+<footer><span>© 2026 Negotium</span><span>Independent by design.</span></footer>
+</body></html>
